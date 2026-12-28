@@ -1,0 +1,8 @@
+/AGENTS.md
+/config.json
+/log/
+/output/
+/lib/state/
+/lib/tools/
+__pycache__/
+*.py[cod]
